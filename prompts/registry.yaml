@@ -1,0 +1,5 @@
+agents:
+  agent-code-reviewer: 
+    description: "Placeholder"
+    current_version: "1.0.0"
+    path: "agent-code-reviewer"
